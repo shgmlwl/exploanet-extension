@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Unsorted Exoplanet Screen",
+  "description": "Voyager-record creatures intervene on NASA's exoplanet page and briefly restore the screen.",
+  "version": "1.0.0",
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://science.nasa.gov/exoplanets*",
+        "https://science.nasa.gov/exoplanets/*"
+      ],
+      "js": [
+        "content/voyager-intervention.js"
+      ],
+      "css": [
+        "styles/voyager-intervention.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "image/*.png",
+        "music/*.wav",
+        "record_img/*.gif",
+        "record_img/*.png",
+        "record_img/*.jpg"
+      ],
+      "matches": [
+        "https://science.nasa.gov/*"
+      ]
+    }
+  ]
+}
